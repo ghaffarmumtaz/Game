@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.active {
+    background-color: #d6a3b3 !important;
+}
+.showWinner{
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+    padding: 4px 6px;
+    text-align: center;
+}
+#main{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #882d59;
+    gap: 10px;
+}
+
+#gameBox{
+    display: flex;
+    width: 55%;
+    height: 60%;
+    border-radius: 100px;
+    position: relative;
+}
+
+#player1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    width: 50%;
+    height: 100%;
+    background: #b46d86;
+}
+
+.nameScore1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.totalScorePlayer1{
+    font-size: 6rem;
+}
+
+.crScore1{
+    text-align: center;
+}
+
+.currentScorePlayer1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white    ;
+    border-radius: 10%;
+    width: 20%;
+    height: 20%;
+    background-color: brown;
+}
+
+/* Player 2 */
+
+#player2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    width: 50%;
+    height: 100%;
+    background: #b46d86;
+}
+
+.nameScore2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.totalScorePlayer2{
+    font-size: 6rem;
+}
+
+.crScore2{
+    text-align: center;
+}
+
+.currentScorePlayer2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white    ;
+    border-radius: 10%;
+    width: 20%;
+    height: 20%;
+    background-color: brown;
+}
+
+/* buttons */
+
+.gameButtons{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    text-align: center;
+    
+    height: 90%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Centers the element relative to its own size */
+    margin: 10px 0;
+}
+
+.gameButtons button{
+    padding: 5px 8px;
+    border-radius: 20px;
+    border: none;
+}
+
+img{
+    width: 50%;
+    height: 100%;
+    margin:  0 auto;
+}
+
+/* Responsive */
+
+@media (max-width: 786px){
+    body{
+        overflow: none;
+    }
+ #gameBox{
+    width: 90%;
+    height: 80%;
+ }   
+ .totalScorePlayer1{
+    font-size: 3rem;
+}
+.totalScorePlayer2{
+    font-size: 3rem;
+}
+img{
+    width: 60%;
+    height: 80%;
+}
+.gameButtons button{
+    padding: 2px 5px;
+    font-size: 0.7rem;
+    font-weight: 700;
+
+}
+.gameButtons{
+    width: 25%;
+    height: 80%;
+    
+}
+.currentScorePlayer1, .currentScorePlayer2 {
+    width: 40%;
+}
+
+}
